@@ -1,0 +1,114 @@
+.newBook {
+    display: none;
+}
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+  margin: 0;
+  padding: 0;
+}
+#library {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 30px;
+}
+.bookCard {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  padding: 20px;
+  width: 200px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  position: relative;
+}
+
+.bookCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+}
+
+.bookCard p {
+  margin: 8px 0;
+  font-size: 14px;
+  color: #333;
+}
+button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 5px;
+  font-weight: bold;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+#btn { 
+  background-color: #007bff;
+  color: #fff;
+}
+
+#btn:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
+
+.removeBtn {
+  background-color: #f44336;
+  color: #fff;
+  margin-right: 5px;
+}
+
+.removeBtn:hover {
+  background-color: #c62828;
+  transform: scale(1.05);
+}
+
+.toggleBtn {
+  background-color: #4caf50;
+  color: #fff;
+}
+
+.toggleBtn:hover {
+  background-color: #2e7d32;
+  transform: scale(1.05);
+}
+.newBook {
+  display: none;
+  background-color: #fff;
+  padding: 20px 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  max-width: 400px;
+  margin: 20px auto;
+}
+
+.newBook input[type="text"],
+.newBook input[type="number"],
+.newBook input[type="checkbox"] {
+  width: 100%;
+  padding: 6px 10px;
+  margin: 6px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.newBook button {
+  width: 100%;
+  margin-top: 10px;
+  background-color: #007bff;
+  color: #fff;
+}
+input:focus {
+  outline: none;
+  border: 2px solid #007bff;
+  box-shadow: 0 0 6px rgba(0,123,255,0.4);
+}
+
+.bookCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+}
